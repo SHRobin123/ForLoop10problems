@@ -1,6 +1,7 @@
 // Print 1 to N
 //redwan tumi ki khola kaiva?
 //Mahi 40 tk bikka dew marker kinbu
+// Sabikun Nahar kalke ak ta thali neia aysho bikka korbu 2 jon ak shate 
 
 #include <stdio.h>
 
