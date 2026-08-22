@@ -1,0 +1,37 @@
+// Print 1 to N
+
+#include <stdio.h>
+
+int main() {
+    int n;
+    scanf("%d", &n);
+
+    for (int i = 1; i <= n; i++) {
+        printf("%d ", i);
+    }
+
+    return 0;
+}
+
+// input : 5
+// output:1 2 3 4 5
+
+/*
+C++ code for just reading
+do not think about c++ code just compare with c that you already know
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int n;
+    cin >> n;
+
+    for (int i = 1; i <= n; i++) {
+        cout << i << " ";
+    }
+
+    return 0;
+}
+
+*/
