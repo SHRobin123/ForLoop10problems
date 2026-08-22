@@ -1,9 +1,4 @@
-// Print 1 to N
-//redwan tumi ki khola kaiva?
-//Mahi 40 tk bikka dew marker kinbu
-// Sabikun Nahar kalke ak ta thali neia aysho bikka korbu 2 jon ak shate 
-// Anima ki rag korla?
-// Yamim tume concert korle amader ke kinto free triket deio
+//print n to 1
 
 #include <stdio.h>
 
@@ -11,19 +6,18 @@ int main() {
     int n;
     scanf("%d", &n);
 
-    for (int i = 1; i <= n; i++) {
+    for (int i = n; i >= 1; i--) {
         printf("%d ", i);
     }
 
     return 0;
 }
 
-// input : 5
-// output:1 2 3 4 5
+//input : 5
+//output :5 4 3 2 1
 
 /*
-C++ code for just reading
-do not think about c++ code just compare with c that you already know
+c++
 
 #include <iostream>
 using namespace std;
@@ -33,10 +27,13 @@ int main() {
     cin >> n;
 
     for (int i = 1; i <= n; i++) {
-        cout << i << " ";
+        if (i % 2 == 0) {
+            cout << i << " ";
+        }
     }
 
     return 0;
 }
 
 */
+
