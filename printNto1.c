@@ -3,6 +3,7 @@
 //Mahi 40 tk bikka dew marker kinbu
 // Sabikun Nahar kalke ak ta thali neia aysho bikka korbu 2 jon ak shate 
 // Anima ki rag korla?
+// Yamim tume concert korle amader ke kinto free triket deio
 
 #include <stdio.h>
 
